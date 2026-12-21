@@ -1,0 +1,13 @@
+# Vista, CA Rent Calculator: How Much Can I Afford?
+
+> The typical rent in Vista, CA is $2,249. To keep it at 30% of income, you need about $89,960 a year; the median household makes $94,975.
+
+## Key findings
+
+1. The typical rent in Vista, CA is $2,249. To keep it at 30% of income, you need about $89,960 a year; the median household makes $94,975.
+2. What salary do you need to rent in Vista? About $89,960 a year for the typical rent of $2,249.
+3. What rent can I afford on $60,000 in Vista? $1,500 a month at 30% of income, below the typical rent.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent-calculator/vista-ca](https://www.aptologia.com/us/rent-calculator/vista-ca)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
