@@ -1,0 +1,14 @@
+# Cost of Living in Beaver City, NE: Rent, Income and Prices
+
+> Prices in Nebraska are 7.8% below the U.S. average. In Beaver City, the typical household earns $56,354 a year and the typical rent is $703 a month.
+
+## Highlights
+
+1. What is the median income in Beaver City? $56,354 a year per household, 30% less than the U.S. median.
+2. Prices in Nebraska are 7.8% below the U.S. average. In Beaver City, the typical household earns $56,354 a year and the typical rent is $703 a month.
+3. Is Beaver City expensive to live in? Prices in Nebraska are 7.8% below the U.S. average.
+4. How much do you need to earn to rent in Beaver City? About $28,100 a year before taxes, so the typical rent of $703 takes 30% of your income.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/cost-of-living/beaver-city-ne](https://www.aptologia.com/us/cost-of-living/beaver-city-ne)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
